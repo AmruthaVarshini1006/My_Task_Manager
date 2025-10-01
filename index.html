@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="main-title">My Task Manager</h1>
+    <div class="input-area">
+      <input type="text" id="task-input" placeholder="Add a new task...">
+      <input type="date" id="due-date-input" title="Due Date">
+      <input type="time" id="due-time-input" title="Due Time">
+      <button id="add-task-btn">Add Task</button>
+    </div>
+    <ul id="task-list"></ul>
+
+    <div class="filter-area">
+        <button id="filter-all-btn" class="filter-btn active">All Tasks</button>
+        <button id="filter-week-btn" class="filter-btn">Next 7 Days</button>
+        <button id="filter-month-btn" class="filter-btn">Next 30 Days</button>
+    </div>
+
+    <div class="progress-area">
+      <h3>Progress: <span id="completed-count">0</span>/<span id="total-count">0</span></h3>
+      <div class="progress-bar-container">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+    </div>
+    <div class="result">
+      <div class="pie-chart-container">
+        <canvas id="pie-chart" width="200" height="200"></canvas>
+      </div>
+      <div id="pie-chart-legend"></div>
+    </div>
+  </div>
+  <script src="task.js"></script>
+</body>
+</html>
